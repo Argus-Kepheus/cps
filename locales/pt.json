@@ -20,7 +20,7 @@
   },
   "nav": {
     "home": "Início",
-    "contato": "Contato",
+    "contact": "Contato",
     "mittag_leffler": "Desafio Mittag-Leffler Uniparamétrica",
     "transparency": "Transparência Institucional",
     "prize_pool": "Inscrição e Premiação",
@@ -30,7 +30,7 @@
     "pageTitle": "Início",
     "title": "Competições Computacionais",
     "kicker": "Computação científica · precisão · desempenho",
-    "intro": "Portal público de uma plataforma de competições acadêmicas organizada pela [Editora Argus Kepheus](https://www.arguskepheus.com.br/#home), voltada a desafios reprodutíveis de computação científica. O website publica documentação, recebe os arquivos da participação de teste e executa apenas verificações locais preliminares; a avaliação autoritativa ocorre em infraestrutura separada.",
+    "intro": "Portal público de uma plataforma de competições acadêmicas organizada pela [Editora Argus Kepheus](https://www.arguskepheus.com.br/#home), voltada a desafios reprodutíveis de computação científica. O website publica documentação sobre os desafios; a avaliação autoritativa ocorre em infraestrutura separada.",
     "cta": {
       "challenges": "Explorar desafios",
       "mittagLeffler": "Abrir Mittag-Leffler"
@@ -51,9 +51,9 @@
       }
     },
     "description": "Competições acadêmicas organizadas pela Editora Argus Kepheus, com foco em computação científica, precisão numérica e desempenho.",
-    "status": "Estado atual: há uma participação informal de teste em pré-publicação para o desafio Mittag-Leffler. Nenhuma edição oficial está publicada ou com inscrições abertas neste portal."
+    "status": "Inscrições encerradas. A participação de teste do desafio Mittag-Leffler foi concluída e não recebe novos envios. Nenhuma edição oficial está com inscrições abertas. Novas informações serão publicadas neste site."
   },
-  "contato": {
+  "contact": {
     "pageTitle": "Contato",
     "title": "Contato",
     "description": "Canal geral para dúvidas sobre o projeto e suas competições. Submissões de teste não são enviadas por esta página.",
@@ -67,10 +67,10 @@
       "subject": "Assunto",
       "message": "Mensagem",
       "send": "Enviar Mensagem",
-      "privacyPolicy": "Li e aceito a <a href='#privacyPolicy'>política de privacidade</a> e dou meu consentimento para o processamento dos meus dados pessoais."
+      "privacyPolicy": "Li e aceito a <a href='#privacy-policy'>política de privacidade</a> e dou meu consentimento para o processamento dos meus dados pessoais."
     },
-    "submissionNote": "Para fazer uma participação de teste, use o formulário específico disponível no desafio Mittag-Leffler.",
-    "submissionLink": "Abrir submissão de teste"
+    "submissionNote": "A participação de teste do desafio Mittag-Leffler está encerrada e não recebe novos envios.",
+    "submissionLink": "Ver participação de teste encerrada"
   },
   "footer": {
     "copyright": "© 2026 Editora Argus Kepheus — Todos os direitos reservados.",
@@ -314,7 +314,7 @@
     "mlfName": "Função de Mittag-Leffler uniparamétrica",
     "mlfSummary": "Desenvolvimento de algoritmos para avaliar numericamente a função de Mittag-Leffler de um parâmetro, com precisão, estabilidade e desempenho reprodutível.",
     "mlfDetail": "O desafio investiga métodos numéricos para calcular a função de Mittag-Leffler uniparamétrica com precisão e estabilidade em regimes computacionalmente exigentes. As soluções devem combinar uma formulação matemática adequada, controle de erros de ponto flutuante, uso eficiente de memória e tempo de execução reprodutível. O desempenho só é comparado depois que a solução cumpre os critérios de precisão definidos para a edição; parâmetros, domínio e ambiente computacional podem variar entre edições.",
-    "competitionSummary": "Este desafio define um problema científico-computacional duradouro. Cada realização concreta é uma edição, com regras e parâmetros próprios. Quando houver uma edição oficial publicada, seu edital informará cronograma, critérios de participação e eventuais condições financeiras. A participação de teste atual é informal, sem taxa e sem prêmio.",
+    "competitionSummary": "Este desafio define um problema científico-computacional duradouro. Cada realização concreta é uma edição, com regras e parâmetros próprios. Quando houver uma edição oficial publicada, seu edital informará cronograma, critérios de participação e eventuais condições financeiras. A participação de teste, informal, sem taxa e sem prêmio, está encerrada.",
     "languageLabel": "Linguagem de programação",
     "variantName": "Uniparamétrica",
     "variantDescription": "Um único parâmetro alpha.",
@@ -391,11 +391,30 @@
     },
     "solutionHash": "SHA-256 da solução"
   },
+  "h1R2Development": {
+    "title": "Envio de teste H1-R2 — desenvolvimento local",
+    "warning": "Este formulário experimental funciona apenas com o endpoint local. Ele não está publicado para participantes.",
+    "boundary": "A verificação no navegador é preliminar. O recebimento não executa nem avalia a solução.",
+    "name": "Nome do participante",
+    "email": "Email",
+    "note": "Observação opcional",
+    "consent": "Li e aceito a",
+    "submit": "Enviar teste local",
+    "sending": "Enviando os arquivos ao endpoint local...",
+    "success": "Submissão recebida. Guarde o recibo abaixo.",
+    "preflightError": "Confira os arquivos, os dados de contato e o hash antes de enviar.",
+    "sendError": "Não foi possível confirmar o recebimento. Uma nova tentativa manterá a mesma chave se os dados não mudarem.",
+    "receiptTitle": "Recibo da submissão de teste",
+    "receiptId": "Identificador da submissão",
+    "receivedAt": "Recebida em",
+    "solutionHash": "SHA-256 da solução",
+    "manifestHash": "SHA-256 do manifesto"
+  },
   "participation": {
     "testTitle": "Participação de teste",
-    "testBadge": "SUBMISSÃO DE TESTE · PRÉ-PUBLICAÇÃO",
-    "testDescription": "Participação informal para testar a documentação, o fluxo de envio e a integração com a infraestrutura de avaliação. Não é uma edição oficial, não cobra taxa e não oferece prêmio.",
-    "openTest": "Abrir participação de teste",
+    "testBadge": "PARTICIPAÇÃO DE TESTE · ENCERRADA",
+    "testDescription": "Esta participação informal de teste foi concluída e não recebe novos envios. Não foi uma edição oficial, não cobrou taxa e não ofereceu prêmio. Novas informações serão publicadas neste site.",
+    "openTest": "Ver participação de teste encerrada",
     "submit": "Enviar submissão de teste",
     "filesIntro": "Este canal é exclusivo da participação de teste. Envie exatamente os dois arquivos contratuais, sem `ZIP`:",
     "preflightHint": "Antes do envio, o navegador faz apenas uma verificação preliminar dos arquivos. Ele não executa a solução, não mede precisão nem desempenho e não substitui a validação autoritativa realizada fora deste website.",
@@ -408,9 +427,9 @@
     "selectFiles": "Selecione os dois arquivos para executar a validação local.",
     "consent": "Li e aceito a",
     "back": "Voltar ao desafio",
-    "banner": "PARTICIPAÇÃO DE TESTE · PRÉ-PUBLICAÇÃO",
-    "bannerLabel": "Aviso de participação de teste em pré-publicação",
-    "intro": "Documentação destinada à participação de teste deste desafio. Este website orienta e recebe os arquivos; a avaliação autoritativa é uma etapa separada. Assistência por IA/LLMs é permitida, e o participante continua responsável pelos arquivos entregues.",
+    "banner": "INSCRIÇÕES ENCERRADAS",
+    "bannerLabel": "Aviso de participação de teste encerrada",
+    "intro": "A documentação abaixo permanece disponível apenas para consulta e descreve as regras usadas na participação de teste. As instruções de envio não estão mais em vigor.",
     "summaryTitle": "Resumo desta participação",
     "summaryItems": [
       {
@@ -491,7 +510,9 @@
     "localValidationText": "Confere nomes dos arquivos, limite de tamanho, `UTF-8`/`BOM`/newline final, chaves de `report.json`, presença da interface `solution(...)` e correspondência `SHA-256`. Não executa a solução nem mede precisão ou desempenho.",
     "judgeValidationTitle": "2. Validação autoritativa fora do website",
     "judgeValidationText": "Depois do recebimento, os arquivos são encaminhados ao sistema de avaliação separado, que aplica a validação autoritativa e, para submissões válidas, as etapas de precisão e desempenho descritas neste guia. A aprovação do preflight local não significa que a submissão foi aprovada ou avaliada.",
-    "description": "Documentação e submissão de teste em pré-publicação para o desafio Mittag-Leffler.",
+    "description": "Participação de teste encerrada do desafio Mittag-Leffler, com documentação para consulta.",
+    "closedTitle": "Envios encerrados",
+    "closedText": "Esta participação de teste não recebe mais arquivos. Agradecemos a quem participou e a quem ajudou na divulgação. Novas informações serão publicadas neste site.",
     "identityError": "Preencha nome, email e consentimento antes do envio.",
     "preflightError": "A verificação local encontrou problemas. Corrija os arquivos antes de enviar.",
     "unavailable": "Não foi possível concluir a verificação local. Selecione os arquivos novamente.",

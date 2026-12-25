@@ -28,11 +28,11 @@ import{a as _,c as S,d as C}from"./chunk-DCTU4USQ.js";import{a as i,d as p}from"
     </article>`).join(""):`<p>${i(n("editions.noRules"))}</p>`}async function x(e={}){var g,f,b,v,y;let t=await _(),d=((g=e==null?void 0:e.params)==null?void 0:g.slug)||"",o=((f=e==null?void 0:e.params)==null?void 0:f.editionSlug)||"",a=S(t,d),s=C(t,d,o);if(!a||!s){let P=`
       <h1>${i(n("error.notFound.title"))}</h1>
       <p>${i(n("editions.notFound"))}</p>
-      <a href="#desafios" class="btn primary">${i(n("challenges.backToChallenges"))}</a>`;return{html:$("edition",P,!1),metadata:{title:n("error.notFound.title"),description:n("error.description")}}}let c=(b=s.content)==null?void 0:b.call,N=`
+      <a href="#challenges" class="btn primary">${i(n("challenges.backToChallenges"))}</a>`;return{html:$("edition",P,!1),metadata:{title:n("error.notFound.title"),description:n("error.description")}}}let c=(b=s.content)==null?void 0:b.call,N=`
     <nav class="edition-breadcrumb" aria-label="${i(n("editions.breadcrumb"))}">
-      <a href="#desafios">${i(n("challenges.title"))}</a>
+      <a href="#challenges">${i(n("challenges.title"))}</a>
       <span aria-hidden="true">/</span>
-      <a href="#desafios/${encodeURIComponent(a.slug)}">${i(a.name)}</a>
+      <a href="#challenges/${encodeURIComponent(a.slug)}">${i(a.name)}</a>
       <span aria-hidden="true">/</span>
       <span>${i(s.public_code||s.name)}</span>
     </nav>

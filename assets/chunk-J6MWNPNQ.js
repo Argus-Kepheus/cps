@@ -58,6 +58,6 @@ import{b as a}from"./chunk-FYMMFH3J.js";import{a as i}from"./chunk-55JHTTGY.js";
     </section>
 
     <div class="button-container">
-      <a href="#contato" id="privacy-back-button" class="btn primary" data-i18n="buttons.back">${t("buttons.back")}</a>
+      <a href="#contact" id="privacy-back-button" class="btn primary" data-i18n="buttons.back">${t("buttons.back")}</a>
     </div>
   `;return i("privacy-policy",c)}export{s as buildPrivacyPolicyPage};

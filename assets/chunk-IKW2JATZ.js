@@ -1,4 +1,4 @@
-import{b as h}from"./chunk-FYMMFH3J.js";import{a as t}from"./chunk-55JHTTGY.js";import{a as i}from"./chunk-D2XV4R5X.js";import"./chunk-65ESAS5F.js";function l(){let e=`
+import{b as h}from"./chunk-FYMMFH3J.js";import{a as t}from"./chunk-55JHTTGY.js";import{a as i}from"./chunk-D2XV4R5X.js";import"./chunk-65ESAS5F.js";function s(){let e=`
     <section class="home-hero" id="home-overview" data-reading-anchor>
       <div class="home-hero-copy">
         <p class="home-kicker" data-i18n="home.kicker">${i("home.kicker")}</p>
@@ -6,8 +6,8 @@ import{b as h}from"./chunk-FYMMFH3J.js";import{a as t}from"./chunk-55JHTTGY.js";
         <p class="home-lede">${h(i("home.intro"))}</p>
         <p class="home-status-note" data-i18n="home.status">${i("home.status")}</p>
         <div class="cta-buttons">
-          <a class="btn primary" href="#desafios" data-i18n="home.cta.challenges">${i("home.cta.challenges")}</a>
-          <a class="btn outline" href="#desafios/mittag-leffler" data-i18n="home.cta.mittagLeffler">${i("home.cta.mittagLeffler")}</a>
+          <a class="btn primary" href="#challenges" data-i18n="home.cta.challenges">${i("home.cta.challenges")}</a>
+          <a class="btn outline" href="#challenges/mittag-leffler" data-i18n="home.cta.mittagLeffler">${i("home.cta.mittagLeffler")}</a>
         </div>
       </div>
     </section>
@@ -29,4 +29,4 @@ import{b as h}from"./chunk-FYMMFH3J.js";import{a as t}from"./chunk-55JHTTGY.js";
         </article>
       </div>
     </section>
-  `;return t("home",e)}export{l as buildHomePage};
+  `;return t("home",e)}export{s as buildHomePage};
